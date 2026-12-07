@@ -76,7 +76,8 @@ from openpyxl import Workbook, load_workbook
 # Full code is available in the main.py file.
 ```
 ## Patent Information
- <a href="https://github.com/lmno3418/GazeGuard/blob/main/Patent.pdf">Patent</a><br>
+<a href="Patent.pdf"><img src="Demonstration/Patent.png" alt="Patent publication: Facial Guard Smart Glasses for Secure Attendance Capture" width="700"></a><br>
+<a href="Patent.pdf">Download / view the full Patent.pdf</a><br><br>
 Title: Facial Guard Smart Glasses for Secure Attendance Capture<br>
 Patent Number: 202421016351 A<br>
 Filed in: India<br>
